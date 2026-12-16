@@ -1,4 +1,4 @@
-# Monitorly
+# Watchtower 
 
 Website change monitoring: give it a URL and a plain-English description of what to watch
 ("new Software Engineer Intern roles in India"); it checks on a schedule, detects meaningful
